@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <form id="registrationForm" autocomplete="off">
+      <h2>🎓 Student Registration</h2>
+
+      <!-- Floating Label Inputs -->
+      <div class="input-group">
+        <input type="text" required>
+        <label>First Name</label>
+      </div>
+
+      <div class="input-group">
+        <input type="text" required>
+        <label>Last Name</label>
+      </div>
+
+      <div class="input-group">
+        <input type="email" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" required>
+        <label>Password</label>
+      </div>
+
+      <div class="input-group">
+        <input type="tel" required>
+        <label>Phone Number</label>
+      </div>
+
+      <div class="group">
+        <label>Date of Birth</label>
+        <input type="date" required>
+      </div>
+
+      <div class="group">
+        <label>Date & Time</label>
+        <input type="datetime-local">
+      </div>
+
+      <div class="group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" required> Male</label>
+          <label><input type="radio" name="gender"> Female</label>
+          <label><input type="radio" name="gender"> Other</label>
+        </div>
+      </div>
+
+      <div class="input-group">
+  <input type="text" required>
+  <label>Hobby</label>
+</div>
+
+
+      <div class="group">
+        <label>Qualifications</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox"> 10th</label>
+          <label><input type="checkbox"> 12th</label>
+          <label><input type="checkbox"> Bachelor</label>
+          <label><input type="checkbox"> Master</label>
+        </div>
+      </div>
+
+      <div class="group">
+        <label>Upload File</label>
+        <input type="file">
+      </div>
+
+      <div class="input-group">
+        <textarea rows="3" required></textarea>
+        <label>Address</label>
+      </div>
+
+      <div class="input-group">
+        <input type="text" required>
+        <label>City</label>
+      </div>
+
+      <div class="input-group">
+        <input type="text" required>
+        <label>State</label>
+      </div>
+
+      <div class="group">
+        <label>Country</label>
+        <select required>
+          <option value="">-- Select Country --</option>
+          <option>India</option>
+          <option>USA</option>
+          <option>UK</option>
+          <option>Pakistan</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <input type="text" required>
+        <label>Zip Code</label>
+      </div>
+
+      <div class="btn-group">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
